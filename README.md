@@ -1,5 +1,3 @@
-A multithreaded Python network scanner that discovers devices on your local network and checks for open ports.
-
 # Network Scanner
 
 A simple Python tool that finds the devices connected to your local network
