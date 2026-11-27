@@ -41,18 +41,18 @@ command, so it does not need raw sockets.
 ## Example output
 
     $ python network_scanner.py
-    Your IP : 192.168.1.7
-    Scanning: 192.168.1.0/24  (256 addresses)
+    Your IP : 192.168.100.35
+    Scanning: 192.168.100.0/24  (256 addresses)
 
     Found 4 device(s), checking ports...
     IP               MAC                Hostname                     Open ports
     ------------------------------------------------------------------------------------------
-    192.168.1.1      a4:2b:8c:11:3f:02  router.lan                   80 (HTTP), 443 (HTTPS)
-    192.168.1.7      3c:22:fb:9a:10:5d  habiba-laptop                22 (SSH), 8000 (HTTP-alt)  <- you
-    192.168.1.12     00:1a:79:2e:44:1b  -                            9100 (Printer), 1900 (UPnP)
-    192.168.1.20     b8:27:eb:4c:7a:11  raspberrypi                  22 (SSH), 8080 (HTTP-alt)
+    192.168.100.1    d0:ef:c1:xx:xx:xx  -                            53 (DNS), 80 (HTTP), 443 (HTTPS)
+    192.168.100.35   ?                  DESKTOP-6ODOBVG              139 (NetBIOS), 445 (SMB (file sharing))  <- you
+    192.168.100.48   2a:99:94:xx:xx:xx  -                            -
+    192.168.100.53   b2:18:cb:xx:xx:xx  -                            -
 
-    4 device(s) found in 6.4s
+    4 device(s) found in 14.2s
 
 A MAC of `?` and a hostname of `-` mean the device did not answer the ARP
 table or reverse DNS. That is normal for phones and for devices that block it.
